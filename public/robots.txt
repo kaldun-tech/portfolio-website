@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://taras-smereka.com/sitemap-index.xml
+Sitemap: https://taras-smereka.dev/sitemap-index.xml
 
 # Disallow crawling of admin or private areas
 Disallow: /admin

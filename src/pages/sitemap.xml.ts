@@ -13,7 +13,7 @@ const generateSiteMap = (pages: typeof pages) =>
        .map(({ url, changefreq, priority }) => {
          return `
        <url>
-           <loc>${new URL(url, 'https://taras-smereka.com').href}</loc>
+           <loc>${new URL(url, 'https://taras-smereka.dev').href}</loc>
            <lastmod>${new Date().toISOString()}</lastmod>
            <changefreq>${changefreq}</changefreq>
            <priority>${priority}</priority>

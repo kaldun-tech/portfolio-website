@@ -8,7 +8,7 @@ Personal portfolio website for a protocol engineer targeting hiring managers at 
 
 **Tech Stack:** Astro 5, Tailwind CSS, TypeScript
 **Deployment:** Vercel
-**Live Site:** https://taras-smereka.com
+**Live Site:** https://taras-smereka.dev
 
 ## Development Commands
 
