@@ -26,7 +26,7 @@ npm run format       # Format with Prettier
 portfolio-website/
 ├── src/
 │   ├── components/     # Astro components (Header, Footer, ProjectCard, etc.)
-│   ├── data/           # TypeScript data files (projects.ts)
+│   ├── data/           # TypeScript data files (projects.ts, experience.ts)
 │   ├── layouts/        # Layout.astro (base template)
 │   ├── pages/          # index.astro, portfolio.astro
 │   └── styles/         # global.css (Tailwind)
@@ -54,7 +54,7 @@ Engineering managers and technical leads at blockchain protocol companies who ne
 
 ### Positioning (Guide Role)
 
-- **Empathy:** Understands building mission-critical infrastructure (9 years SCADA/power grids)
+- **Empathy:** Understands building mission-critical infrastructure (8.5 years SCADA/power grids)
 - **Authority:** Merged PRs to Hedera with measurable impact (5.6x performance improvement)
 
 ### Content Guidelines

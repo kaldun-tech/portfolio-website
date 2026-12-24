@@ -3,10 +3,11 @@ import Layout from '../layouts/Layout.astro';
 import Button from '../components/Button.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import { projects } from '../data/projects';
+import { experience } from '../data/experience';
 
 const title = 'Taras Smereka: Distributed Systems Engineer';
 const description =
-  'Protocol engineer making ambitious blockchain infrastructure measurably faster. 6 merged PRs to Hedera including 5.6x performance improvement. Open to protocol engineering opportunities.';
+  'Protocol engineer making ambitious blockchain infrastructure measurably faster. 5 merged PRs to Hedera including 5.6x performance improvement. Currently building trust infrastructure at BlockHaven.';
 
 const featuredProjects = projects.filter(p => p.featured);
 ---
@@ -31,7 +32,7 @@ const featuredProjects = projects.filter(p => p.featured);
           </p>
 
           <p class="text-lg md:text-xl text-gray-700 mb-8 leading-relaxed">
-            9 years building infrastructure for power grids serving millions. Now applying that discipline to blockchain protocols — 6 merged PRs to Hedera (5.6x performance improvement) and active contributions to Lightning Labs' taproot-assets and loop.
+            8.5 years building infrastructure for power grids serving millions. Now applying that discipline to blockchain protocols — 5 merged PRs to Hedera (5.6x performance improvement) and active contributions to Lightning Labs' taproot-assets and loop.
           </p>
 
           <div class="flex flex-col sm:flex-row gap-4">
@@ -113,35 +114,50 @@ const featuredProjects = projects.filter(p => p.featured);
       <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-12">Experience</h2>
 
       <div class="space-y-12">
-        <!-- AspenTech OSI -->
-        <div>
-          <h3 class="text-xl font-semibold text-gray-900 mb-2">AspenTech OSI (2015-2024)</h3>
-          <p class="text-gray-600 font-medium mb-4">Senior Software Engineer - Platform Server & Distribution Management Systems</p>
-          <p class="text-gray-700 mb-4">Built and optimized mission-critical power grid control systems for utilities serving millions of customers:</p>
-          <ul class="space-y-2 text-gray-700 ml-4">
-            <li class="flex gap-3">
-              <span class="text-gray-400">•</span>
-              <span>Real-time data processing for utilities serving millions</span>
-            </li>
-            <li class="flex gap-3">
-              <span class="text-gray-400">•</span>
-              <span>High-availability distributed systems with strict reliability requirements</span>
-            </li>
-            <li class="flex gap-3">
-              <span class="text-gray-400">•</span>
-              <span>Performance optimization and database tuning</span>
-            </li>
-            <li class="flex gap-3">
-              <span class="text-gray-400">•</span>
-              <span>DevOps champion for build process modernization</span>
-            </li>
-          </ul>
-        </div>
+        {experience.map(({ role, company, dates, location, highlights, link }) => (
+          <div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-2">
+              {role}
+              {company && (
+                <>
+                  {' — '}
+                  {company.href ? (
+                    <a
+                      href={company.href}
+                      target="_blank"
+                      rel="noopener"
+                      class="text-brand-blue hover:text-brand-blue-dark transition-colors underline"
+                    >{company.name}</a>
+                  ) : (
+                    company.name
+                  )}
+                </>
+              )}
+            </h3>
+            <p class="text-gray-600 font-medium mb-4">{dates} • {location}</p>
+            <ul class="space-y-2 text-gray-700 ml-4">
+              {highlights.map((highlight) => (
+                <li class="flex gap-3">
+                  <span class="text-gray-400">•</span>
+                  <span>{highlight}</span>
+                </li>
+              ))}
+            </ul>
+            {link && (
+              <a
+                href={link.href}
+                class="inline-block mt-4 ml-4 text-sm font-medium text-brand-blue hover:text-brand-blue-dark transition-colors underline"
+              >
+                {link.label} →
+              </a>
+            )}
+          </div>
+        ))}
 
         <!-- Open Source -->
-        <div>
+        <div id="open-source" class="scroll-mt-24">
           <h3 class="text-xl font-semibold text-gray-900 mb-2">Open Source Contributions</h3>
-          <p class="text-gray-600 font-medium mb-4">Hedera (6 Merged PRs) • Lightning Labs (5 PRs)</p>
+          <p class="text-gray-600 font-medium mb-4">Hedera (5 Merged PRs) • Lightning Labs (2 Merged, 3 Open)</p>
           <p class="text-gray-700 mb-4">Contributing to Hedera's PBJ library, Hiero Consensus Node, Hiero SDK, and Lightning Labs' taproot-assets and loop:</p>
           <ul class="space-y-2 text-gray-700 ml-4">
             <li class="flex gap-3">
@@ -181,7 +197,7 @@ const featuredProjects = projects.filter(p => p.featured);
 
       <div class="space-y-6 mb-12">
         <p class="text-lg text-gray-700 leading-relaxed">
-          I spent 9 years building SCADA systems for power utilities — infrastructure where downtime means blackouts. I know what it takes to build systems that can't fail.
+          I spent 8.5 years building SCADA systems for power utilities — infrastructure where downtime means blackouts. I know what it takes to build systems that can't fail.
         </p>
 
         <p class="text-lg text-gray-700 leading-relaxed">
@@ -432,18 +448,9 @@ const featuredProjects = projects.filter(p => p.featured);
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-16 md:py-24">
       <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-8">Current Focus</h2>
 
-      <div class="space-y-6">
-        <p class="text-lg text-gray-700 leading-relaxed">
-          <strong>I'm interested in protocol engineering roles</strong> at companies building blockchain
-          infrastructure, distributed systems, or financial technology platforms.
-        </p>
-
-        <p class="text-lg text-gray-700 leading-relaxed">
-          I'm also available for <strong>select consulting engagements</strong>,
-          particularly projects involving protocol optimization, blockchain development, or high-performance backend
-          systems.
-        </p>
-      </div>
+      <p class="text-lg text-gray-700 leading-relaxed">
+        Currently building trust infrastructure at BlockHaven, and contributing to Bitcoin and Hedera open source in my spare time. Always happy to talk distributed systems, protocols and correctness.
+      </p>
     </div>
   </section>
 

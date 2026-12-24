@@ -36,7 +36,7 @@ const description =
           </div>
 
           <h3 class="text-2xl font-semibold text-gray-900 mb-2">Hedera Hashgraph & Hiero Protocol</h3>
-          <p class="text-gray-600 font-medium mb-4">4 Merged Pull Requests</p>
+          <p class="text-gray-600 font-medium mb-4">5 Merged Pull Requests</p>
 
           <p class="text-gray-700 mb-6 leading-relaxed">
             Contributing to Hedera's Protocol Buffer for Java (PBJ) library, Go SDK and Hiero Consensus Node. Focus on performance optimization, developer experience improvements, and network topology configuration.
@@ -85,7 +85,7 @@ const description =
                     rel="noopener noreferrer"
                     class="hover:text-brand-blue transition-colors"
                   >
-                    OneOf Field Handling Investigation (#635)
+                    OneOf Field Handling Investigation (#635, not merged)
                   </a>
                 </p>
                 <p class="text-gray-700 text-sm ml-4">
@@ -106,6 +106,38 @@ const description =
                 </p>
                 <p class="text-gray-700 text-sm ml-4">
                   Added API for configuring mesh and geographic network topologies before node initialization. Implemented builder pattern with immutable configuration records and comprehensive test coverage.
+                </p>
+              </div>
+
+              <div>
+                <p class="text-gray-900 font-medium mb-1">
+                  <a
+                    href="https://github.com/hiero-ledger/hiero-sdk-go/pull/1638"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="hover:text-brand-blue transition-colors"
+                  >
+                    Go SDK TLS Session Resumption Fix (#1638)
+                  </a>
+                </p>
+                <p class="text-gray-700 text-sm ml-4">
+                  Added certificate verification during TLS session resumption, when the existing peer certificate check may be skipped. Resolved the related gosec security warnings that were failing CI.
+                </p>
+              </div>
+
+              <div>
+                <p class="text-gray-900 font-medium mb-1">
+                  <a
+                    href="https://github.com/hiero-ledger/hiero-sdk-go/pull/1635"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="hover:text-brand-blue transition-colors"
+                  >
+                    Go SDK Testing Documentation (#1635)
+                  </a>
+                </p>
+                <p class="text-gray-700 text-sm ml-4">
+                  Added a testing guide for unit and end-to-end tests, plus a sample environment file documenting the variables that tests and examples require.
                 </p>
               </div>
             </div>
@@ -163,11 +195,11 @@ const description =
       <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-12">Mission-Critical Systems</h2>
 
       <div class="rounded-lg border border-gray-200 bg-white p-6 md:p-8">
-        <h3 class="text-2xl font-semibold text-gray-900 mb-2">SCADA Systems at AspenTech OSI (2015-2024)</h3>
-        <p class="text-gray-600 font-medium mb-6">9 years of production systems engineering</p>
+        <h3 class="text-2xl font-semibold text-gray-900 mb-2">SCADA Systems at AspenTech OSI (February 2016–September 2024)</h3>
+        <p class="text-gray-600 font-medium mb-6">8.5 years of production systems engineering</p>
 
         <p class="text-gray-700 mb-6 leading-relaxed">
-          Spent 9 years optimizing mission-critical power grid control systems that directly impact utility operations
+          Spent 8.5 years optimizing mission-critical power grid control systems that directly impact utility operations
           and customer service. This foundational experience shaped my approach to building systems that must be
           reliable, performant, and cost-effective at scale.
         </p>
